@@ -1,0 +1,25 @@
+footer {
+  float: left;
+  width: 100%;
+  background-color: var(--gray-color-dark);
+  padding: 10px;
+  box-sizing: border-box;
+  text-align: center;
+  color: white;
+  font-size: 14px;
+  margin-top: 60px;
+}
+
+footer a {
+  color: white;
+  text-decoration: underline;
+  text-decoration-color: #999;
+}
+
+footer a:hover {
+  color: var(--gray-color);
+}
+
+footer div {
+  margin-bottom: 10px;
+}

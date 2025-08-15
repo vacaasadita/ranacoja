@@ -1,0 +1,73 @@
+aside {
+  float: left;
+  background-color: white;
+  width: 300px;
+  margin-top: 40px;
+  border: 1px solid var(--gray-color);
+  box-shadow: 0 0 5px var(--gray-color);
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+aside h3 {
+  font-size: 18px;
+  text-transform: uppercase;
+  color: var(--primary-color);
+  background-color: var(--secundary-color);
+  text-align: center;
+  padding: 5px;
+  font-family: "NunitoSans-Bold",Arial, Helvetica, sans-serif;
+}
+
+.widget {
+  margin-bottom: 60px;
+}
+
+.link{
+  display: flex;
+  justify-content: start;
+  text-align: left;
+}
+
+.widget form input[type="email"], .widget form input[type="password"] {
+  width: 100%;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+  padding: 5px 0;
+}
+
+.widget form input[type="submit"] {
+  width: 100%;
+  text-transform: uppercase;
+  color: white;
+  background-color: var(--primary-color);
+  padding: 10px;
+  border: none;
+  transition: all .5s ease;
+}
+
+.widget form input[type="submit"]:hover {
+  background-color: var(--primary-color-dark);
+  cursor: pointer;
+}
+
+.widget ul {
+  list-style: circle;
+  padding-left: 20px;
+}
+
+.widget ul li {
+  margin: 15px 0;
+}
+
+.widget blockquote {
+  margin: 0;
+  color: var(--gray-color-dark);
+  font-style: italic;
+}
+
+@media screen and  (max-width:700px) {
+  aside {
+    width: 100%;
+  }
+}

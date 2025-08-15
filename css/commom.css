@@ -1,0 +1,37 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "NunitoSans-Regular",'Courier New', Courier, monospace;
+  background-image: url(../img/bg-pattern.png);
+  scroll-behavior: smooth;
+}
+
+#container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.secundary__color {
+  color: var(--secundary-color-dark);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+  transform: all .3s ease;
+}
+
+a:hover {
+  color: var(--primary-color-dark);
+}
+
+.home {
+  max-width: 1200px;
+  margin: auto;
+}
